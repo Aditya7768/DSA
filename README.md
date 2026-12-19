@@ -31,6 +31,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Aditya7768/DSA/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Aditya7768/DSA/tree/master/0009-palindrome-number) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Aditya7768/DSA/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Hash Table
@@ -101,6 +102,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Aditya7768/DSA/tree/master/0002-add-two-numbers) |
 | [0706-design-hashmap](https://github.com/Aditya7768/DSA/tree/master/0706-design-hashmap) |
 ## Design
 |  |
@@ -180,4 +182,8 @@
 | [1795-rearrange-products-table](https://github.com/Aditya7768/DSA/tree/master/1795-rearrange-products-table) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Aditya7768/DSA/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 | [3475-dna-pattern-recognition](https://github.com/Aditya7768/DSA/tree/master/3475-dna-pattern-recognition) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Aditya7768/DSA/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
