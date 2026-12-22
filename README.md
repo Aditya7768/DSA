@@ -45,6 +45,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Aditya7768/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0706-design-hashmap](https://github.com/Aditya7768/DSA/tree/master/0706-design-hashmap) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Aditya7768/DSA/tree/master/1796-second-largest-digit-in-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aditya7768/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -53,6 +54,7 @@
 | [0242-valid-anagram](https://github.com/Aditya7768/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Aditya7768/DSA/tree/master/0344-reverse-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Aditya7768/DSA/tree/master/1796-second-largest-digit-in-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aditya7768/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -65,6 +67,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Aditya7768/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0881-boats-to-save-people](https://github.com/Aditya7768/DSA/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/Aditya7768/DSA/tree/master/0912-sort-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aditya7768/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Trie
 |  |
 | ------- |
@@ -94,6 +97,7 @@
 | [0169-majority-element](https://github.com/Aditya7768/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Aditya7768/DSA/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Aditya7768/DSA/tree/master/0347-top-k-frequent-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aditya7768/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -165,6 +169,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Aditya7768/DSA/tree/master/0011-container-with-most-water) |
 | [0881-boats-to-save-people](https://github.com/Aditya7768/DSA/tree/master/0881-boats-to-save-people) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aditya7768/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Timsort
 |  |
 | ------- |
