@@ -202,4 +202,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Aditya7768/DSA/tree/master/0020-valid-parentheses) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Aditya7768/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
